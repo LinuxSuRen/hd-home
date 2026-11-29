@@ -28,7 +28,7 @@ Consider the naming of asset files are not all the same, we collect the projects
 
 ## Available tools
 
-The total number of tools is: 191
+The total number of tools is: 192
 
 
 | Name | Latest | Download | Edit |
@@ -188,6 +188,7 @@ The total number of tools is: 191
 | [operator-sdk](https://github.com/operator-framework/operator-sdk) | [![GitHub release](https://img.shields.io/github/release/operator-framework/operator-sdk.svg?label=release)](https://github.com/operator-framework/operator-sdk/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/operator-framework/operator-sdk/total) | [Edit](config/operator-framework/operator-sdk.yml) |
 | [oras](https://github.com/oras-project/oras) | [![GitHub release](https://img.shields.io/github/release/oras-project/oras.svg?label=release)](https://github.com/oras-project/oras/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/oras-project/oras/total) | [Edit](config/oras-project/oras.yml) |
 | [pacproxy](https://github.com/williambailey/pacproxy) | [![GitHub release](https://img.shields.io/github/release/williambailey/pacproxy.svg?label=release)](https://github.com/williambailey/pacproxy/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/williambailey/pacproxy/total) | [Edit](config/williambailey/pacproxy.yml) |
+| [pi-panel](https://github.com/linuxsuren/pi-panel) | [![GitHub release](https://img.shields.io/github/release/linuxsuren/pi-panel.svg?label=release)](https://github.com/linuxsuren/pi-panel/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/linuxsuren/pi-panel/total) | [Edit](config/linuxsuren/pi-panel.yml) |
 | [plugins](https://github.com/containernetworking/plugins) | [![GitHub release](https://img.shields.io/github/release/containernetworking/plugins.svg?label=release)](https://github.com/containernetworking/plugins/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/containernetworking/plugins/total) | [Edit](config/containernetworking/plugins.yml) |
 | [popeye](https://github.com/derailed/popeye) | [![GitHub release](https://img.shields.io/github/release/derailed/popeye.svg?label=release)](https://github.com/derailed/popeye/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/derailed/popeye/total) | [Edit](config/derailed/popeye.yml) |
 | [protobuf](https://github.com/protocolbuffers/protobuf) | [![GitHub release](https://img.shields.io/github/release/protocolbuffers/protobuf.svg?label=release)](https://github.com/protocolbuffers/protobuf/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/protocolbuffers/protobuf/total) | [Edit](config/protocolbuffers/protobuf.yml) |
