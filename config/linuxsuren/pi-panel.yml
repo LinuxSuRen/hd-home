@@ -5,8 +5,6 @@ formatOverrides:
   windows: zip
   linux: tar.gz
   darwin: tar.gz
-replacements:
-  arm: armv7
 categories:
 - hardware
 - iot
