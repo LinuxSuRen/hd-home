@@ -1,0 +1,13 @@
+# preview-deployer: one VM per pull request, deploy the PR image in it
+# releases: https://github.com/LinuxSuRen/preview-deployer/releases
+filename: "{{.Name}}-{{.VersionNum}}-{{.OS}}-{{.Arch}}"
+binary: preview-deployer
+tar: true
+formatOverrides:
+  windows: zip
+  linux: tar.gz
+  darwin: tar.gz
+versionCmd: 'version'
+categories:
+- ci
+- cd
