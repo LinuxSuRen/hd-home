@@ -1,0 +1,12 @@
+filename: "{{.Name}}-{{.OS}}-{{.Arch}}"
+binary: home-gate
+tar: "false"
+supportOS:
+- linux
+- darwin
+supportArch:
+- amd64
+- arm64
+categories:
+- security
+versionCmd: '-version'
