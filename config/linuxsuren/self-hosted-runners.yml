@@ -1,0 +1,18 @@
+filename: "runnerdeck_{{.VersionNum}}_{{.OS}}_{{.Arch}}"
+binary: runnerdeck
+targetBinary: runnerdeck
+tar: true
+formatOverrides:
+  linux: tar.gz
+  darwin: tar.gz
+supportOS:
+- linux
+- darwin
+supportArch:
+- amd64
+- arm64
+categories:
+- ci
+- cd
+- vm
+versionCmd: version
