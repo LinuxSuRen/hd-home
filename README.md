@@ -28,7 +28,7 @@ Consider the naming of asset files are not all the same, we collect the projects
 
 ## Available tools
 
-The total number of tools is: 195
+The total number of tools is: 196
 
 
 | Name | Latest | Download | Edit |
@@ -203,6 +203,7 @@ The total number of tools is: 195
 | [sealed-secrets](https://github.com/bitnami-labs/sealed-secrets) | [![GitHub release](https://img.shields.io/github/release/bitnami-labs/sealed-secrets.svg?label=release)](https://github.com/bitnami-labs/sealed-secrets/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/bitnami-labs/sealed-secrets/total) | [Edit](config/bitnami-labs/sealed-secrets.yml) |
 | [sealer](https://github.com/sealerio/sealer) | [![GitHub release](https://img.shields.io/github/release/sealerio/sealer.svg?label=release)](https://github.com/sealerio/sealer/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/sealerio/sealer/total) | [Edit](config/sealerio/sealer.yml) |
 | [sealos](https://github.com/labring/sealos) | [![GitHub release](https://img.shields.io/github/release/labring/sealos.svg?label=release)](https://github.com/labring/sealos/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/labring/sealos/total) | [Edit](config/labring/sealos.yml) |
+| [self-hosted-runners](https://github.com/linuxsuren/self-hosted-runners) | [![GitHub release](https://img.shields.io/github/release/linuxsuren/self-hosted-runners.svg?label=release)](https://github.com/linuxsuren/self-hosted-runners/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/linuxsuren/self-hosted-runners/total) | [Edit](config/linuxsuren/self-hosted-runners.yml) |
 | [sops](https://github.com/mozilla/sops) | [![GitHub release](https://img.shields.io/github/release/mozilla/sops.svg?label=release)](https://github.com/mozilla/sops/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/mozilla/sops/total) | [Edit](config/mozilla/sops.yml) |
 | [source-to-image](https://github.com/openshift/source-to-image) | [![GitHub release](https://img.shields.io/github/release/openshift/source-to-image.svg?label=release)](https://github.com/openshift/source-to-image/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/openshift/source-to-image/total) | [Edit](config/openshift/source-to-image.yml) |
 | [spin](https://github.com/spinnaker/spin) | [![GitHub release](https://img.shields.io/github/release/spinnaker/spin.svg?label=release)](https://github.com/spinnaker/spin/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/spinnaker/spin/total) | [Edit](config/spinnaker/spin.yml) |
