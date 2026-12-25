@@ -3,6 +3,10 @@ binary: hd
 formatOverrides:
   windows: zip
   linux: tar.gz
+replacements:
+  arm: arm6     # 旧版 hd 在 32 位 ARM 上统一报 arm，引导到 armv6（armv6/armv7 均可运行）
+  armv6: arm6   # hd >= v0.1.1 在树莓派 Zero/1B 上报 armv6
+  armv7: arm7   # hd >= v0.1.1 在树莓派 2B+ 上报 armv7
 postInstalls:
   - cmd: hd
     args:
