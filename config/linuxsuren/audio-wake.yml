@@ -1,0 +1,33 @@
+filename: "{{.Name}}-{{.OS}}-{{.Arch}}.tar.gz"
+tar: false         # the release is a directory bundle, the installation hook unpacks it
+supportOS:
+- linux
+supportArch:
+- amd64
+- arm64
+categories:
+- ai
+installation:
+  cmd: bash
+  args:
+  - -c
+  - |
+    set -euo pipefail
+    bundle="audio-wake-{{.OS}}-{{.Arch}}"
+    prefix="/usr/local/lib/audio-wake"
+    staging="$(mktemp -d)"
+    trap 'rm -rf "$staging"' EXIT
+
+    tar xzf "${bundle}.tar.gz" -C "$staging"
+
+    # the bundle keeps its shared libraries and assets next to the binary,
+    # rpath is $ORIGIN/lib so the whole directory has to stay together
+    as_root() {
+      if [ "$(id -u)" -eq 0 ]; then "$@"; else sudo "$@"; fi
+    }
+    as_root rm -rf "$prefix"
+    as_root mkdir -p "$(dirname "$prefix")"
+    as_root mv "$staging/${bundle}" "$prefix"
+    as_root ln -sfn "${prefix}/audio-wake" "/usr/local/bin/audio-wake"
+
+    echo "installed audio-wake into ${prefix}"
