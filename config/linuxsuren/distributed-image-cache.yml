@@ -1,0 +1,8 @@
+filename: "{{.Name}}_{{.VersionNum}}_{{.OS}}_{{.Arch}}.tar.gz"
+binary: image-cache
+tar: true
+replacements:
+  arm: armv7
+categories:
+- container
+- network
