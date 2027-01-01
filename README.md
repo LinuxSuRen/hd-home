@@ -28,7 +28,7 @@ Consider the naming of asset files are not all the same, we collect the projects
 
 ## Available tools
 
-The total number of tools is: 199
+The total number of tools is: 200
 
 
 | Name | Latest | Download | Edit |
@@ -74,6 +74,7 @@ The total number of tools is: 199
 | [dapper](https://github.com/rancher/dapper) | [![GitHub release](https://img.shields.io/github/release/rancher/dapper.svg?label=release)](https://github.com/rancher/dapper/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/rancher/dapper/total) | [Edit](config/rancher/dapper.yml) |
 | [deck](https://github.com/Kong/deck) | [![GitHub release](https://img.shields.io/github/release/Kong/deck.svg?label=release)](https://github.com/Kong/deck/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/Kong/deck/total) | [Edit](config/Kong/deck.yml) |
 | [dify-plugin-daemon](https://github.com/langgenius/dify-plugin-daemon) | [![GitHub release](https://img.shields.io/github/release/langgenius/dify-plugin-daemon.svg?label=release)](https://github.com/langgenius/dify-plugin-daemon/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/langgenius/dify-plugin-daemon/total) | [Edit](config/langgenius/dify-plugin-daemon.yml) |
+| [distributed-image-cache](https://github.com/linuxsuren/distributed-image-cache) | [![GitHub release](https://img.shields.io/github/release/linuxsuren/distributed-image-cache.svg?label=release)](https://github.com/linuxsuren/distributed-image-cache/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/linuxsuren/distributed-image-cache/total) | [Edit](config/linuxsuren/distributed-image-cache.yml) |
 | [diun](https://github.com/crazy-max/diun) | [![GitHub release](https://img.shields.io/github/release/crazy-max/diun.svg?label=release)](https://github.com/crazy-max/diun/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/crazy-max/diun/total) | [Edit](config/crazy-max/diun.yml) |
 | [docker-debug](https://github.com/zeromake/docker-debug) | [![GitHub release](https://img.shields.io/github/release/zeromake/docker-debug.svg?label=release)](https://github.com/zeromake/docker-debug/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/zeromake/docker-debug/total) | [Edit](config/zeromake/docker-debug.yml) |
 | [dolt](https://github.com/dolthub/dolt) | [![GitHub release](https://img.shields.io/github/release/dolthub/dolt.svg?label=release)](https://github.com/dolthub/dolt/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/dolthub/dolt/total) | [Edit](config/dolthub/dolt.yml) |
