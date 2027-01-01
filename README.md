@@ -28,7 +28,7 @@ Consider the naming of asset files are not all the same, we collect the projects
 
 ## Available tools
 
-The total number of tools is: 196
+The total number of tools is: 197
 
 
 | Name | Latest | Download | Edit |
@@ -67,6 +67,7 @@ The total number of tools is: 196
 | [containerd](https://github.com/containerd/containerd) | [![GitHub release](https://img.shields.io/github/release/containerd/containerd.svg?label=release)](https://github.com/containerd/containerd/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/containerd/containerd/total) | [Edit](config/containerd/containerd.yml) |
 | [cosign](https://github.com/sigstore/cosign) | [![GitHub release](https://img.shields.io/github/release/sigstore/cosign.svg?label=release)](https://github.com/sigstore/cosign/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/sigstore/cosign/total) | [Edit](config/sigstore/cosign.yml) |
 | [cri-tools](https://github.com/kubernetes-sigs/cri-tools) | [![GitHub release](https://img.shields.io/github/release/kubernetes-sigs/cri-tools.svg?label=release)](https://github.com/kubernetes-sigs/cri-tools/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/kubernetes-sigs/cri-tools/total) | [Edit](config/kubernetes-sigs/cri-tools.yml) |
+| [croc](https://github.com/schollz/croc) | [![GitHub release](https://img.shields.io/github/release/schollz/croc.svg?label=release)](https://github.com/schollz/croc/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/schollz/croc/total) | [Edit](config/schollz/croc.yml) |
 | [ctop](https://github.com/bcicen/ctop) | [![GitHub release](https://img.shields.io/github/release/bcicen/ctop.svg?label=release)](https://github.com/bcicen/ctop/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/bcicen/ctop/total) | [Edit](config/bcicen/ctop.yml) |
 | [dagger](https://github.com/dagger/dagger) | [![GitHub release](https://img.shields.io/github/release/dagger/dagger.svg?label=release)](https://github.com/dagger/dagger/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/dagger/dagger/total) | [Edit](config/dagger/dagger.yml) |
 | [dapper](https://github.com/rancher/dapper) | [![GitHub release](https://img.shields.io/github/release/rancher/dapper.svg?label=release)](https://github.com/rancher/dapper/releases/latest) | ![GitHub All Releases](https://img.shields.io/github/downloads/rancher/dapper/total) | [Edit](config/rancher/dapper.yml) |
