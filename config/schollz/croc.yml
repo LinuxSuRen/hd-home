@@ -1,0 +1,25 @@
+filename: "{{.Name}}_{{.Version}}_{{.OS}}-{{.Arch}}"
+tar: true
+formatOverrides:
+  windows: zip
+  linux: tar.gz
+  darwin: tar.gz
+replacements:
+  linux: Linux
+  darwin: macOS
+  windows: Windows
+  dragonfly: DragonFlyBSD
+  freebsd: FreeBSD
+  netbsd: NetBSD
+  openbsd: OpenBSD
+  '386': 32bit
+  amd64: 64bit
+  arm: ARM
+  armv5: ARMv5
+  armv6: ARMv5  # The ARM archive requires ARMv7.
+  armv7: ARM
+  arm64: ARM64
+  riscv64: RISCV64
+categories:
+- network
+versionCmd: '--version'
